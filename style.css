@@ -1,0 +1,168 @@
+#popupContainer {
+  display: none;
+}
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  padding: 2rem;
+}
+
+/* =========================
+   POPUP STYLING
+========================= */
+#popupContainer {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#popupForm {
+  background: white;
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 320px;
+}
+
+#popupForm h2 {
+  margin-bottom: 1rem;
+}
+
+#popupForm form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+#popupForm label {
+  text-align: left;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+#popupForm input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+#popupForm button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#popupForm button[type="submit"] {
+  background-color: #0078d4;
+  color: white;
+}
+
+#popupForm button[type="button"] {
+  background-color: #bbb;
+  color: white;
+}
+
+/* =========================
+   BUTTON
+========================= */
+#addBookBtn {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.3s;
+}
+
+.deleteBtn {
+  background-color: #d40e00;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.3s;
+}
+
+.readStatus {
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.3s;
+}
+
+.readTrue {
+  background-color: #55d400;
+}
+
+.readFalse {
+  background-color: #d40e00;
+}
+
+#addBookBtn:hover {
+  background-color: #005fa3;
+}
+
+.deleteBtn:hover {
+  background-color: #005fa3;
+}
+
+/* =========================
+   TABLE
+========================= */
+#bookTable {
+  width: 100%;
+  border-collapse: collapse; /* Ensures even borders */
+  background-color: #fff;
+  border: 2px solid #ccc; /* Outer border */
+  table-layout: fixed;
+}
+
+#bookTable th,
+#bookTable td {
+  border: 1px solid #ccc; /* Uniform grid lines */
+  padding: 12px; /* Equal padding in all cells */
+  text-align: left;
+  vertical-align: middle;
+  word-wrap: break-word;
+}
+
+#bookTable thead {
+  background-color: #e9e9e9;
+  color: #000;
+  font-weight: bold;
+}
+
+#bookTable tbody tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+#bookTable tbody tr:hover {
+  background-color: #e1ecf7;
+  transition: background 0.2s ease-in-out;
+}
